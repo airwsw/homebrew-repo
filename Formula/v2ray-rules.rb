@@ -1,5 +1,5 @@
 class V2rayRules < Formula
-  version "202612162203"
+  version "202612172205"
 
   url "https://github.com/Loyalsoldier/v2ray-rules-dat.git"
 
@@ -13,7 +13,7 @@ class V2rayRules < Formula
   end
   resource "direct-list" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/direct-list.txt"
-    sha256 "d852e3a781190c5408ed1a987f7b97ebefd56571a60877362a0c99a660672445" # direct-list.txt
+    sha256 "02cf0322b3112e6c5e1cfd57559e70364dd19abc9d80a5e74b88b9cdb924ae15" # direct-list.txt
   end
   resource "direct-tld-list" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/direct-tld-list.txt"
@@ -21,15 +21,15 @@ class V2rayRules < Formula
   end
   resource "geoip" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geoip.dat"
-    sha256 "51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013" # geoip.dat
+    sha256 "ccffaf79d3d76e0474ebdf5c9abc33cd6912f68a22898abddf32c8c063f0eeef" # geoip.dat
   end
   resource "geosite" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat"
-    sha256 "af10196111a0de56d070f39cc5eab6f8ae724f827ef4da226d74d4115cb930cc" # geosite.dat
+    sha256 "3074cfdfdfd12cde82245f4de14cc1ffc12cdec8e677e056a7f3aa33c12daabe" # geosite.dat
   end
   resource "gfw" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/gfw.txt"
-    sha256 "426f4a68abe80acea3c693d84ef9c5ba4142cf72cc25c3dac3d3523f23dda0ed" # gfw.txt
+    sha256 "23cbad213bce95b1f21c5653489330204d21d1b75dbeebce0315bdb64d09baf1" # gfw.txt
   end
   resource "google-cn" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/google-cn.txt"
@@ -41,7 +41,7 @@ class V2rayRules < Formula
   end
   resource "proxy-list" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/proxy-list.txt"
-    sha256 "d3c41bbfedb07867c96dae8a6839ef19035eed66c2b3c701e742b898ed1b5017" # proxy-list.txt
+    sha256 "d1c034e7d4f57fdcc5810d93bf263f27eff316aeb248fdd1d392088b5a910e6a" # proxy-list.txt
   end
   resource "proxy-tld-list" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/proxy-tld-list.txt"
@@ -49,7 +49,7 @@ class V2rayRules < Formula
   end
   resource "reject-list" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/reject-list.txt"
-    sha256 "5620171bd848bd52e0eb33fcacce41490e6fbc224fcb2d87cf4d374bbca6781c" # reject-list.txt
+    sha256 "cf6785a5a7975c396015e1dd858c9710407c0b7934f9a76bd2ac22406e990896" # reject-list.txt
   end
   resource "win-extra" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/win-extra.txt"
