@@ -1,5 +1,5 @@
 class V2rayRules < Formula
-  version ""
+  version "202612290344"
 
   url "https://github.com/Loyalsoldier/v2ray-rules-dat.git"
 
@@ -13,11 +13,11 @@ class V2rayRules < Formula
   end
   resource "direct-list" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/direct-list.txt"
-    sha256 "e22f0c097850312f9c143c025b2f9044eac9e1774625fea5669fc8c25f7aed6c" # direct-list.txt
+    sha256 "1685ff8e0d6277f0736a67c9f7f29e1dc52577c96639e8a903913e391028c1be" # direct-list.txt
   end
   resource "direct-tld-list" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/direct-tld-list.txt"
-    sha256 "92259f6285dc27f0393df40f6c10f7ee1288a44389a33c5449d5eef32fbe22c2" # direct-tld-list.txt
+    sha256 "3568ab24e0aeb6a10497133e4c541ac9b929cd5913d5e5dbd3c8f8ef41307c4b" # direct-tld-list.txt
   end
   resource "geoip" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geoip.dat"
@@ -25,7 +25,7 @@ class V2rayRules < Formula
   end
   resource "geosite" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat"
-    sha256 "e67c75a7b9679e34f46bc0818d2549c573a9ce5a3190982f61590b2957f559ad" # geosite.dat
+    sha256 "ec84273c9e8512618f0d0afd3b582034b35748b64d903990ba48eb7e9af694dd" # geosite.dat
   end
   resource "gfw" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/gfw.txt"
@@ -41,7 +41,7 @@ class V2rayRules < Formula
   end
   resource "proxy-list" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/proxy-list.txt"
-    sha256 "f556dda76e2371edce7d43d06d6b47462ea77cdd51dee61cbdb66397a8dd9441" # proxy-list.txt
+    sha256 "f28744aa676c21214d1b7016e03a5309f53ce577c56227c4d4dd18a16283041a" # proxy-list.txt
   end
   resource "proxy-tld-list" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/proxy-tld-list.txt"
@@ -49,7 +49,7 @@ class V2rayRules < Formula
   end
   resource "reject-list" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/reject-list.txt"
-    sha256 "07d9f97ca4c987bc8ea48a531a75bab15d8e73b6b887f00efc72aa42b9eecb24" # reject-list.txt
+    sha256 "c889e719b9fbda8df9ca8b9a471b07ee984a9e4e6226208e79d1a9d4afc808e7" # reject-list.txt
   end
   resource "win-extra" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/win-extra.txt"
