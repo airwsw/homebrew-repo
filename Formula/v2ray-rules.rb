@@ -1,5 +1,5 @@
 class V2rayRules < Formula
-  version "202612290344"
+  version "202612292203"
 
   url "https://github.com/Loyalsoldier/v2ray-rules-dat.git"
 
@@ -13,7 +13,7 @@ class V2rayRules < Formula
   end
   resource "direct-list" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/direct-list.txt"
-    sha256 "1685ff8e0d6277f0736a67c9f7f29e1dc52577c96639e8a903913e391028c1be" # direct-list.txt
+    sha256 "a2d0e51815c3db0203b38947fa16e03b4c61db782c5ddc15c43fc740a2722321" # direct-list.txt
   end
   resource "direct-tld-list" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/direct-tld-list.txt"
@@ -25,7 +25,7 @@ class V2rayRules < Formula
   end
   resource "geosite" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat"
-    sha256 "ec84273c9e8512618f0d0afd3b582034b35748b64d903990ba48eb7e9af694dd" # geosite.dat
+    sha256 "46c07fb195f9e03c8c7913236750ac99613e1dbaf9ad7bbfc4c7259026db8530" # geosite.dat
   end
   resource "gfw" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/gfw.txt"
@@ -41,7 +41,7 @@ class V2rayRules < Formula
   end
   resource "proxy-list" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/proxy-list.txt"
-    sha256 "f28744aa676c21214d1b7016e03a5309f53ce577c56227c4d4dd18a16283041a" # proxy-list.txt
+    sha256 "8d3cb26d5da7ae8a3cee8f1f85e423dec3d5840d0f17727a29805545a56e48bc" # proxy-list.txt
   end
   resource "proxy-tld-list" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/proxy-tld-list.txt"
@@ -49,7 +49,7 @@ class V2rayRules < Formula
   end
   resource "reject-list" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/reject-list.txt"
-    sha256 "c889e719b9fbda8df9ca8b9a471b07ee984a9e4e6226208e79d1a9d4afc808e7" # reject-list.txt
+    sha256 "d8b2d6e83fa93757d192d952df126af82f377df44e942334fa41b2fcc79701d4" # reject-list.txt
   end
   resource "win-extra" do
     url "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/win-extra.txt"
